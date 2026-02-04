@@ -1,0 +1,6 @@
+@ActividadEntregable1_HostAddress = http://localhost:5197
+
+GET {{ActividadEntregable1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
